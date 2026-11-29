@@ -1046,4 +1046,8 @@ defmodule TelemetryNode do
     defstruct id: 12438, active: true
   end
 
+  defmodule BufferState_15602 do
+    defstruct id: 1782, active: true
+  end
+
 end
