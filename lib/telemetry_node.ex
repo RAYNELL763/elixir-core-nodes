@@ -1054,4 +1054,8 @@ defmodule TelemetryNode do
     defstruct id: 19135, active: true
   end
 
+  defmodule CacheEntry_1929 do
+    defstruct id: 6895, active: true
+  end
+
 end
