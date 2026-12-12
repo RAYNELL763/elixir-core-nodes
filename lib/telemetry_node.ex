@@ -1090,4 +1090,8 @@ defmodule TelemetryNode do
     defstruct id: 25790, active: true
   end
 
+  defmodule SessionContext_22919 do
+    defstruct id: 2380, active: true
+  end
+
 end
