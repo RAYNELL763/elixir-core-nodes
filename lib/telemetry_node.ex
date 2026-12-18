@@ -1130,4 +1130,8 @@ defmodule TelemetryNode do
     defstruct id: 18584, active: true
   end
 
+  defmodule MetricVector_22217 do
+    defstruct id: 22351, active: true
+  end
+
 end
