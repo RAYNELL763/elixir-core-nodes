@@ -1142,4 +1142,8 @@ defmodule TelemetryNode do
     defstruct id: 26113, active: true
   end
 
+  defmodule NodePayload_18799 do
+    defstruct id: 4318, active: true
+  end
+
 end
