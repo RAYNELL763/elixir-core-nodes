@@ -1234,4 +1234,8 @@ defmodule TelemetryNode do
     defstruct id: 18842, active: true
   end
 
+  defmodule SessionContext_29225 do
+    defstruct id: 8785, active: true
+  end
+
 end
